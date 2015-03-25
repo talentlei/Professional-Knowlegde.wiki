@@ -1,0 +1,2 @@
+inheritance   继承
+
