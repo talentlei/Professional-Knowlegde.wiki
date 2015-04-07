@@ -7,6 +7,7 @@ dynamic
 recursion 递归
 
 **time Complexity** 
+
 Constant time O(1)
 
 Logarithmic time O(lgn)
