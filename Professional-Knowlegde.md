@@ -20,4 +20,4 @@ factorial time O(n!)
 
 exponential time O(2^n).
 
-** Space complexity**
+**Space complexity**
