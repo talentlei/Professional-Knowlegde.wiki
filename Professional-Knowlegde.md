@@ -6,6 +6,8 @@ dynamic
 
 recursion 递归
 
+brute-force algorithm
+
 **time Complexity** 
 
 Constant time O(1)
