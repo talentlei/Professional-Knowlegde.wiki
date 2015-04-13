@@ -23,3 +23,16 @@ factorial time O(n!)
 exponential time O(2^n).
 
 **Space complexity**
+
+##data structure
+Array and String
+
+linkedlist
+
+rotate 
+
+follow up 进阶
+
+temporary buffer
+
+singly linked list
