@@ -6,6 +6,8 @@ dynamic
 
 recursion 递归
 
+Polymorphism 多态
+
 brute-force algorithm
 
 **time Complexity** 
