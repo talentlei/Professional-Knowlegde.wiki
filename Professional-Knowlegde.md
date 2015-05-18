@@ -38,3 +38,27 @@ follow up 进阶
 temporary buffer
 
 singly linked list
+
+##数学术语整理
+
+add， plus 加
+subtract 减 
+multiply ，times 乘  ， product 积
+divide 除  divisible 可被整除的， dividend 被除数 ，divisor 因子，除数  quotient 商 ， remainder 余数
+factorial 阶乘，power 乘方  **radicalsign，rootsign 根号**  round to四舍五入 
+
+union 并集  proper subset 真子集
+
+arithmetic mean 算数平均数
+geometric 几何平均数
+exponent 幂
+square root 平方根
+digit 数字
+variable 变量
+absolute value 绝对值
+mode 众数
+median 中位数
+prime factor 质因子
+common divisor 公约数
+combination 组合
+permutation 排列
