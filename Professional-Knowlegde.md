@@ -62,3 +62,22 @@ prime factor 质因子
 common divisor 公约数
 combination 组合
 permutation 排列
+
+##data Structure
+Arrays
+Strings
+Hash Table
+collisions
+ArrayList
+LinkedList 
+singly LinkedList  （Runner method)
+Recursive
+Stack   last in first out 
+queue   first in first out
+Tree  Balanced vs Unbalanced   Full and Complete 
+Graph
+Binary Tree Traversal
+Tree Balancing : Red-Black Trees and AVL Trees
+Tries
+Graph Traversal : BFS, DFS
+
