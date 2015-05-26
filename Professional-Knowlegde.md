@@ -66,7 +66,7 @@ permutation 排列
 ##data Structure
 Arrays
 Strings
-Hash Table
+Hash Table(map keys to values for highly efficient lookup)
 collisions
 ArrayList
 LinkedList 
@@ -81,3 +81,23 @@ Tree Balancing : Red-Black Trees and AVL Trees
 Tries
 Graph Traversal : BFS, DFS
 
+Bit manipulation
+
+## common use
+insert
+update
+deletd
+index
+collisions
+search
+implement
+lookup
+access
+dynamically
+iteration
+buffer
+recursion
+singly linked list or doubly linked list
+straightforward
+previous
+suppose
