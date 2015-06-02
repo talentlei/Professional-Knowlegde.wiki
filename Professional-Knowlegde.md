@@ -101,3 +101,10 @@ singly linked list or doubly linked list
 straightforward
 previous
 suppose
+
+**1/6/2015**
+perfix sum
+suffix sum
+Selection sort
+Counting sort
+Merge sort
