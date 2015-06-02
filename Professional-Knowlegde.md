@@ -108,3 +108,5 @@ suffix sum
 Selection sort
 Counting sort
 Merge sort
+
+triangular
