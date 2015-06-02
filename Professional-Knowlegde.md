@@ -110,3 +110,7 @@ Counting sort
 Merge sort
 
 triangular
+
+**2/6/2015**
+after simplification 经过简化
+underreporting 漏报
